@@ -1,0 +1,46 @@
+docs_source/zh/best-practices/workbuddy.md
+  s_a947bab1dad7de::t_25f9d6ae03e8b9 20,26,35,37
+  s_a947bab1dad7de::t_0d993e9bcd80dd 31-32
+  s_a947bab1dad7de::t_9a0b4ee9b26922 7,9,15,17-18,36,38-39,45-46
+  s_a947bab1dad7de::t_b98f28ca6e45c8 2,11-14,16,19,21-25,27-30,33-34,40-43,47-58,63,72,91
+  s_a947bab1dad7de::t_41ca84c51b3611 44
+  s_a947bab1dad7de::t_77d8d9c45b8ff1 10
+docs_source/en/best-practices/oauth-pkce.md
+  s_a947bab1dad7de::t_9a0b4ee9b26922 25
+  s_a947bab1dad7de::t_2fa657f46aeca4 5,8,231
+docs_source/zh/best-practices/oauth-pkce.md
+  s_a947bab1dad7de::t_b98f28ca6e45c8 5,8,231
+  s_a947bab1dad7de::t_9a0b4ee9b26922 25
+docs_source/en/best-practices/workbuddy.md
+  s_a947bab1dad7de::t_25f9d6ae03e8b9 20,26,35,37,46,48-50
+  s_a947bab1dad7de::t_41ca84c51b3611 44
+  s_a947bab1dad7de::t_9a0b4ee9b26922 7,9,15-16,36,38-39,45
+  s_a947bab1dad7de::t_2fa657f46aeca4 2,11-14,17-19,21-25,27-30,33-34,40-43,47,51-58,63,72,91
+  s_a947bab1dad7de::t_0d993e9bcd80dd 31-32
+  s_a947bab1dad7de::t_a23ab339f522c9 10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "febb339b76c9573143de5b5f7ae9b304f09ad750",
+  "prompts": {},
+  "sessions": {
+    "s_a947bab1dad7de": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2731c-c3c5-7f81-857b-635ebe711193",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ilimei <514222057@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0d993e9bcd80dd": 100,
+    "t_25f9d6ae03e8b9": 102,
+    "t_2fa657f46aeca4": 100,
+    "t_41ca84c51b3611": 102,
+    "t_9a0b4ee9b26922": 100,
+    "t_b98f28ca6e45c8": 100,
+    "t_f9e0aa742a0167": 100
+  }
+}
