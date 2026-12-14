@@ -1,0 +1,21 @@
+docs_source/en/config.ts
+  s_a947bab1dad7de::t_4628d264e92f35 312
+docs_source/zh/config.ts
+  s_a947bab1dad7de::t_8bf021e6519f2c 320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bf67687247fa443b6403e9a99087bf9cfa5fd377",
+  "prompts": {},
+  "sessions": {
+    "s_a947bab1dad7de": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2731c-c3c5-7f81-857b-635ebe711193",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "ilimei <514222057@qq.com>"
+    }
+  }
+}
